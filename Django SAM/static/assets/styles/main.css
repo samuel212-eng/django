@@ -1,0 +1,104 @@
+/*about*/
+h1{
+    background-color:darkgray;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    color: black;
+    font-size: 40px;
+    font-weight: bold;
+}
+p{
+    background-color: darkgray;
+    border-radius: 20px;
+    padding: 10px;
+    color: black;
+}
+body {
+    padding: 20px;
+    margin: 10px;
+    background-color: #31d2f2;
+}
+h2{
+    text-align: left;
+}
+/*form detail*/
+h3{
+        color: black;
+        font-size: 36px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        text-decoration: underline;
+    }
+form{
+    background-color: aquamarine;
+    color: black;
+    padding: 25px;
+    border-radius: 14px;
+    margin: 20px auto;
+    display: block;
+    width: 50%;
+}
+label,select,textarea,input{
+    color: black;
+    font-family: "Bitstream Charter", serif;
+    width: 100%;
+    padding: 7px;
+    border-radius: 10px;
+}
+h4{
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+button{
+    color: black;
+    background-color: whitesmoke;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    border: none;
+}
+button:hover{
+    background-color: lightblue;
+}
+/*book list*/
+  table{
+            width: 100%;
+            background-color: aquamarine;
+            color: black;
+            border-radius: 10px;
+            border-collapse: collapse;
+        }
+th,td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+
+}
+th{
+    background-color: darkgray;
+    font-family: "Bitstream Charter",serif;
+}
+
+/*contact*/
+ .map iframe {
+     align-items: center;
+     margin: 20px;
+     border-radius: 10px;
+     width: 100%;
+     display: flex;
+ }
+
+
+img{
+    padding: 20px;
+    width:550px;
+    height:500px;
+    align-items: center;
+    align-content: center;
+    display: flex;
+    border-radius:100px;
+
+}
+.carousel-item h5{color: black;}
